@@ -1,0 +1,378 @@
+.app-shell {
+  width: min(1120px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 72px 0 36px;
+}
+
+.intro {
+  max-width: 760px;
+}
+
+.eyebrow {
+  margin: 0 0 14px;
+  color: var(--accent);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.subtitle {
+  max-width: 620px;
+  margin: 0;
+  color: var(--text);
+  font-size: 1.08rem;
+}
+
+.hero-disclaimer {
+  max-width: 720px;
+  margin: 18px 0 0;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--soft-bg);
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+.market-section {
+  margin-top: 64px;
+}
+
+.market-section + .market-section {
+  padding-top: 64px;
+  border-top: 1px solid var(--border);
+}
+
+.section-header {
+  max-width: 760px;
+}
+
+.section-header h2 {
+  margin: 0 0 10px;
+  color: var(--text-h);
+  font-size: 1.75rem;
+  line-height: 1.1;
+}
+
+.section-header p {
+  margin: 0;
+  color: var(--text);
+}
+
+.watch-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.fx-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.watch-card {
+  min-height: 180px;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card-bg);
+  box-shadow: var(--shadow);
+}
+
+.watch-card,
+.interpretation-card,
+.chart-card,
+.data-status-card {
+  transition: border-color 0.2s ease;
+}
+
+.watch-card h2 {
+  margin: 0;
+  color: var(--text-h);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.price-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.history-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.trend-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.status-text {
+  margin: 28px 0 0;
+  color: var(--text);
+}
+
+.error-text {
+  color: var(--error);
+}
+
+.price-list {
+  display: grid;
+  gap: 12px;
+  margin: 28px 0 18px;
+}
+
+.data-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.price-list p {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 0;
+}
+
+.data-list p {
+  display: grid;
+  gap: 2px;
+  margin: 0;
+}
+
+.price-list span,
+.data-list span {
+  color: var(--text);
+  font-size: 0.86rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.price-list strong,
+.data-list strong {
+  color: var(--text-h);
+}
+
+.price-list strong {
+  font-size: 1.45rem;
+}
+
+.data-list strong {
+  font-size: 1rem;
+}
+
+.card-value {
+  margin: 28px 0 10px;
+  color: var(--text-h);
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.trend-label {
+  margin: 28px 0 0;
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.change-text {
+  margin: auto 0 8px;
+  font-weight: 700;
+}
+
+.change-positive {
+  color: var(--positive);
+}
+
+.change-negative {
+  color: var(--negative);
+}
+
+.change-neutral {
+  color: var(--text);
+}
+
+.card-detail {
+  margin: 0;
+  color: var(--text);
+}
+
+.refresh-note {
+  margin: 10px 0 0;
+  color: var(--text);
+  font-size: 0.86rem;
+}
+
+.indicator-note {
+  margin-top: auto;
+  padding-top: 18px;
+  font-size: 0.92rem;
+}
+
+.interpretation-card,
+.chart-card {
+  margin-top: 18px;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card-bg);
+  box-shadow: var(--shadow);
+}
+
+.interpretation-card h2 {
+  margin: 0;
+  color: var(--text-h);
+  font-size: 1.1rem;
+}
+
+.interpretation-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.interpretation-grid p {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+}
+
+.interpretation-grid span {
+  color: var(--text);
+  font-size: 0.86rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.interpretation-grid strong {
+  color: var(--text-h);
+  font-size: 1.1rem;
+}
+
+.interpretation-summary {
+  max-width: 840px;
+  margin: 24px 0 0;
+  color: var(--text);
+  font-size: 1rem;
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.chart-header h2 {
+  margin: 0 0 8px;
+  color: var(--text-h);
+  font-size: 1.1rem;
+}
+
+.chart-header p {
+  max-width: 680px;
+  margin: 0;
+  color: var(--text);
+}
+
+.chart-wrap {
+  width: 100%;
+  height: 360px;
+  margin-top: 24px;
+}
+
+.chart-note {
+  margin-top: 18px;
+  font-size: 0.92rem;
+}
+
+.data-status-card {
+  margin-top: 24px;
+  padding: 20px 24px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card-bg);
+  box-shadow: var(--shadow);
+}
+
+.data-status-card h2 {
+  margin: 0;
+  color: var(--text-h);
+  font-size: 1rem;
+}
+
+.data-status-list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.data-status-list p {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+}
+
+.data-status-list span {
+  color: var(--text);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.data-status-list strong {
+  color: var(--text-h);
+  font-size: 0.95rem;
+}
+
+.app-footer {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  color: var(--text);
+  font-size: 0.92rem;
+}
+
+@media (max-width: 760px) {
+  .app-shell {
+    width: min(100% - 24px, 1120px);
+    padding: 48px 0 28px;
+  }
+
+  .watch-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .fx-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .interpretation-card,
+  .chart-card {
+    padding: 18px;
+  }
+
+  .interpretation-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .data-status-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .chart-wrap {
+    height: 300px;
+  }
+}
+
+@media (max-width: 620px) {
+  .watch-grid,
+  .fx-grid,
+  .data-status-list {
+    grid-template-columns: 1fr;
+  }
+}
